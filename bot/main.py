@@ -153,7 +153,7 @@ def create_bot(**kwargs):
 
         embed.add_field(
             name="Links",
-            value="[Website](https://spreadsheets600.buzz)\n[GitHub](https://github.com/SpreadSheets600/GDG-BIT-POTD)",
+            value="[Website](https://spreadsheets600.xyz)\n[GitHub](https://github.com/SpreadSheets600/GDG-BIT-POTD)",
             inline=False,
         )
 

@@ -389,7 +389,7 @@ class ServerToolsTests(unittest.IsolatedAsyncioTestCase):
         for expected in (
             "SpreadSheets600",
             "2020-01-02",
-            "spreadsheets600.buzz",
+            "spreadsheets600.xyz",
             "GitHub",
             "daily problems",
         ):
